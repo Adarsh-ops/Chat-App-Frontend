@@ -1,0 +1,54 @@
+.animate-color {
+    animation: colorChange 8s infinite;
+}
+
+@keyframes colorChange {
+    0% {
+        background-color: #f0abfc;
+    }
+    25% {
+        background-color: #a5b4fc;
+    }
+    50% {
+        background-color: #a5f3fc;
+    }
+    75% {
+        background-color: #d9f99d;
+    }
+    100% {
+        background-color: #f0abfc;
+    }
+}
+
+.fancy-button {
+    background: linear-gradient(45deg, #1e3a8a, #3b82f6);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fancy-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.fancy-button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.fancy-bg {
+    background: linear-gradient(135deg, #0f172a, #0e235c, #082a9b, #0f172a);
+    background-size: 400%;
+    animation: bgChange 12s ease infinite;
+}
+
+@keyframes bgChange {
+    0% { 
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 50% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
