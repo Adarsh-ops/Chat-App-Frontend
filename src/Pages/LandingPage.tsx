@@ -5,7 +5,6 @@ import '../Css/LandingPage.css'
 export function LandingPage() {
     const [showInput, setShowInput] = useState(false);
     const inputRef = useRef<HTMLInputElement>(null)
-    const [rooms,setRooms]=useState<string[]>([])
     const navigate = useNavigate()
 
     function RoomCodeGenerator() {
@@ -26,7 +25,6 @@ export function LandingPage() {
                 <button type="button" className="text-white fancy-button font-medium rounded-lg text-sm px-6 py-3 text-center inline-flex justify-center shadow-lg cursor-pointer" onClick={() => {
                     const randomId = RoomCodeGenerator();
                     navigate('/chat/'+randomId)
-                    setRooms(code=> [...code, randomId]);
                 }}>
                     Create Room
                     <svg className="rtl:rotate-180 w-4 h-4 ms-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 10">
