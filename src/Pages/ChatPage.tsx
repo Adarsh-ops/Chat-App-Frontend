@@ -21,7 +21,7 @@ export function ChatPage() {
 
         ws.onopen = () => { //After connected then send 
             userIdRef.current = `user-${Date.now()}`
-            ws.send(JSON.stringify({
+            ws.send(JSON.stringify({//Sending to server
                 "type": "join",
                 "payload": {
                     "roomId": id,
@@ -69,7 +69,8 @@ export function ChatPage() {
                             <div
                                 key={index}
                                 className={`px-4 py-2 rounded-sm text-xl ${m.senderId === userIdRef.current
-                                    ? 'bg-gradient-to-br from-blue-800 to-cyan-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-700 text-white font-bold self-end mb-2 font-bold tracking-tight text-gray-900 dark:text-white rounded-tr-none'
+                                    ? 'bg-gradient-to-br from-blue-800 to-cyan-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 
+                                    dark:focus:ring-cyan-700 text-white font-bold self-end mb-2 font-bold tracking-tight text-gray-900 dark:text-white rounded-tr-none'
                                     : 'bg-gradient-to-br from-black to-gray-800 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-gray-500 dark:focus:ring-gray-700 text-white font-bold self-start mb-2 font-bold tracking-tight text-gray-900 dark:text-white rounded-tl-none'
                                     }`}>
                                 {m.message}
